@@ -1,0 +1,684 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Drift Credits | PolySphereLabs</title>
+    <meta name="description" content="Credits and word list notices for Drift.">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=DM+Sans:ital,wght@0,400;0,500;0,600;1,400&family=Instrument+Serif:ital@0;1&display=swap" rel="stylesheet">
+    <style>
+        *, *::before, *::after { margin: 0; padding: 0; box-sizing: border-box; }
+
+        :root {
+            --bg: #FAFAF8;
+            --text: #1A1A18;
+            --text-secondary: #6B6B64;
+            --accent: #2C3E2D;
+            --border: #E2E0DA;
+        }
+
+        html {
+            scroll-behavior: smooth;
+            overflow-x: hidden;
+        }
+
+        body {
+            font-family: 'DM Sans', -apple-system, sans-serif;
+            background: var(--bg);
+            color: var(--text);
+            line-height: 1.6;
+            -webkit-font-smoothing: antialiased;
+            overflow-x: hidden;
+        }
+
+        nav {
+            position: fixed;
+            top: 0;
+            left: 0;
+            right: 0;
+            z-index: 100;
+            padding: 1.25rem 2rem;
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+            background: rgba(250, 250, 248, 0.85);
+            backdrop-filter: blur(20px);
+            -webkit-backdrop-filter: blur(20px);
+            border-bottom: 1px solid var(--border);
+        }
+
+        .logo {
+            font-family: 'Instrument Serif', serif;
+            font-size: 1.35rem;
+            letter-spacing: -0.01em;
+            color: var(--text);
+            text-decoration: none;
+        }
+
+        .nav-links { display: flex; gap: 2rem; }
+
+        .nav-links a {
+            font-size: 0.875rem;
+            font-weight: 500;
+            color: var(--text-secondary);
+            text-decoration: none;
+            transition: color 0.2s;
+        }
+
+        .nav-links a:hover { color: var(--text); }
+
+        .content {
+            max-width: 680px;
+            margin: 0 auto;
+            padding: 8rem 2rem 6rem;
+        }
+
+        .page-label {
+            font-size: 0.75rem;
+            font-weight: 600;
+            letter-spacing: 0.12em;
+            text-transform: uppercase;
+            color: var(--accent);
+            margin-bottom: 1rem;
+        }
+
+        h1 {
+            font-family: 'Instrument Serif', serif;
+            font-size: 2.5rem;
+            letter-spacing: -0.025em;
+            margin-bottom: 0.75rem;
+        }
+
+        .last-updated {
+            font-size: 0.85rem;
+            color: var(--text-secondary);
+            margin-bottom: 3rem;
+        }
+
+        h2 {
+            font-family: 'Instrument Serif', serif;
+            font-size: 1.4rem;
+            letter-spacing: -0.01em;
+            margin-top: 2.5rem;
+            margin-bottom: 0.75rem;
+        }
+
+        p {
+            color: var(--text-secondary);
+            font-size: 1rem;
+            line-height: 1.8;
+            margin-bottom: 1rem;
+        }
+
+        a.inline-link {
+            color: var(--accent);
+            text-decoration: underline;
+            text-underline-offset: 2px;
+        }
+
+        a.inline-link:hover { color: var(--text); }
+
+        footer {
+            padding: 3rem 2rem;
+            text-align: center;
+            border-top: 1px solid var(--border);
+        }
+
+        .footer-links {
+            display: flex;
+            justify-content: center;
+            gap: 2rem;
+            margin-bottom: 1.5rem;
+        }
+
+        .footer-links a {
+            font-size: 0.85rem;
+            color: var(--text-secondary);
+            text-decoration: none;
+            transition: color 0.2s;
+        }
+
+        .footer-links a:hover { color: var(--text); }
+
+        .footer-copy {
+            font-size: 0.8rem;
+            color: var(--text-secondary);
+        }
+
+        @media (max-width: 640px) {
+            nav { padding: 1rem 1.25rem; }
+            .nav-links { gap: 1.25rem; }
+            .nav-links a { font-size: 0.8rem; }
+            .content { padding: 7rem 1.5rem 4rem; }
+        }
+        .notices { white-space: pre-wrap; font-size: 13px; line-height: 1.5; overflow-wrap: anywhere; }
+    </style>
+</head>
+<body>
+    <nav>
+        <a href="/" class="logo">PolySphereLabs</a>
+    </nav>
+
+    <main class="content">
+        <div class="page-label">Drift</div>
+        <h1>Credits</h1>
+        <p class="last-updated">Drift, the word puzzle game</p>
+        <h2>Word lists</h2>
+        <p>The words in Drift's Endless mode were chosen from SCOWL, by Kevin Atkinson, and from Alan Beale's 12dicts, both freely licensed word lists. Their copyright and permission notices follow in full, as their licences ask.</p>
+        <pre class="notices">Word list notices for Drift&#x27;s Endless words (LevelDesign/Words). Words chosen from these lists may ship in the app;
+keep these notices with the app&#x27;s acknowledgments.
+
+== SCOWL, by Kevin Atkinson (https://wordlist.aspell.net) ==
+
+The collective work is Copyright 2000-2018 by Kevin Atkinson as well
+as any of the copyrights mentioned below:
+
+  Copyright 2000-2018 by Kevin Atkinson
+
+  Permission to use, copy, modify, distribute and sell these word
+  lists, the associated scripts, the output created from the scripts,
+  and its documentation for any purpose is hereby granted without fee,
+  provided that the above copyright notice appears in all copies and
+  that both that copyright notice and this permission notice appear in
+  supporting documentation. Kevin Atkinson makes no representations
+  about the suitability of this array for any purpose. It is provided
+  &quot;as is&quot; without express or implied warranty.
+
+Alan Beale &lt;biljir@pobox.com&gt; also deserves special credit as he has,
+in addition to providing the 12Dicts package and being a major
+contributor to the ENABLE word list, given me an incredible amount of
+feedback and created a number of special lists (those found in the
+Supplement) in order to help improve the overall quality of SCOWL.
+
+The 10 level includes the 1000 most common English words (according to
+the Moby (TM) Words II [MWords] package), a subset of the 1000 most
+common words on the Internet (again, according to Moby Words II), and
+frequently class 16 from Brian Kelk&#x27;s &quot;UK English Wordlist
+with Frequency Classification&quot;.
+
+The MWords package was explicitly placed in the public domain:
+
+    The Moby lexicon project is complete and has
+    been place into the public domain. Use, sell,
+    rework, excerpt and use in any way on any platform.
+
+    Placing this material on internal or public servers is
+    also encouraged. The compiler is not aware of any
+    export restrictions so freely distribute world-wide.
+
+    You can verify the public domain status by contacting
+
+    Grady Ward
+    3449 Martha Ct.
+    Arcata, CA  95521-4884
+
+    grady@netcom.com
+    grady@northcoast.com
+
+The &quot;UK English Wordlist With Frequency Classification&quot; is also in the
+Public Domain:
+
+  Date: Sat, 08 Jul 2000 20:27:21 +0100
+  From: Brian Kelk &lt;Brian.Kelk@cl.cam.ac.uk&gt;
+
+  &gt; I was wondering what the copyright status of your &quot;UK English
+  &gt; Wordlist With Frequency Classification&quot; word list as it seems to
+  &gt; be lacking any copyright notice.
+
+  There were many many sources in total, but any text marked
+  &quot;copyright&quot; was avoided. Locally-written documentation was one
+  source. An earlier version of the list resided in a filespace called
+  PUBLIC on the University mainframe, because it was considered public
+  domain.
+
+  Date: Tue, 11 Jul 2000 19:31:34 +0100
+
+  &gt; So are you saying your word list is also in the public domain?
+
+  That is the intention.
+
+The 20 level includes frequency classes 7-15 from Brian&#x27;s word list.
+
+The 35 level includes frequency classes 2-6 and words appearing in at
+least 11 of 12 dictionaries as indicated in the 12Dicts package.  All
+words from the 12Dicts package have had likely inflections added via
+my inflection database.
+
+The 12Dicts package and Supplement is in the Public Domain.
+
+The WordNet database, which was used in the creation of the
+Inflections database, is under the following copyright:
+
+  This software and database is being provided to you, the LICENSEE,
+  by Princeton University under the following license.  By obtaining,
+  using and/or copying this software and database, you agree that you
+  have read, understood, and will comply with these terms and
+  conditions.:
+
+  Permission to use, copy, modify and distribute this software and
+  database and its documentation for any purpose and without fee or
+  royalty is hereby granted, provided that you agree to comply with
+  the following copyright notice and statements, including the
+  disclaimer, and that the same appear on ALL copies of the software,
+  database and documentation, including modifications that you make
+  for internal use or for distribution.
+
+  WordNet 1.6 Copyright 1997 by Princeton University.  All rights
+  reserved.
+
+  THIS SOFTWARE AND DATABASE IS PROVIDED &quot;AS IS&quot; AND PRINCETON
+  UNIVERSITY MAKES NO REPRESENTATIONS OR WARRANTIES, EXPRESS OR
+  IMPLIED.  BY WAY OF EXAMPLE, BUT NOT LIMITATION, PRINCETON
+  UNIVERSITY MAKES NO REPRESENTATIONS OR WARRANTIES OF MERCHANT-
+  ABILITY OR FITNESS FOR ANY PARTICULAR PURPOSE OR THAT THE USE OF THE
+  LICENSED SOFTWARE, DATABASE OR DOCUMENTATION WILL NOT INFRINGE ANY
+  THIRD PARTY PATENTS, COPYRIGHTS, TRADEMARKS OR OTHER RIGHTS.
+
+  The name of Princeton University or Princeton may not be used in
+  advertising or publicity pertaining to distribution of the software
+  and/or database.  Title to copyright in this software, database and
+  any associated documentation shall at all times remain with
+  Princeton University and LICENSEE agrees to preserve same.
+
+The 40 level includes words from Alan&#x27;s 3esl list found in version 4.0
+of his 12dicts package.  Like his other stuff the 3esl list is also in the
+public domain.
+
+The 50 level includes Brian&#x27;s frequency class 1, words appearing
+in at least 5 of 12 of the dictionaries as indicated in the 12Dicts
+package, and uppercase words in at least 4 of the previous 12
+dictionaries.  A decent number of proper names is also included: The
+top 1000 male, female, and Last names from the 1990 Census report; a
+list of names sent to me by Alan Beale; and a few names that I added
+myself.  Finally a small list of abbreviations not commonly found in
+other word lists is included.
+
+The name files form the Census report is a government document which I
+don&#x27;t think can be copyrighted.
+
+The file special-jargon.50 uses common.lst and word.lst from the
+&quot;Unofficial Jargon File Word Lists&quot; which is derived from &quot;The Jargon
+File&quot;.  All of which is in the Public Domain.  This file also contain
+a few extra UNIX terms which are found in the file &quot;unix-terms&quot; in the
+special/ directory.
+
+The 55 level includes words from Alan&#x27;s 2of4brif list found in version
+4.0 of his 12dicts package.  Like his other stuff the 2of4brif is also
+in the public domain.
+
+The 60 level includes all words appearing in at least 2 of the 12
+dictionaries as indicated by the 12Dicts package.
+
+The 70 level includes Brian&#x27;s frequency class 0 and the 74,550 common
+dictionary words from the MWords package.  The common dictionary words,
+like those from the 12Dicts package, have had all likely inflections
+added.  The 70 level also included the 5desk list from version 4.0 of
+the 12Dics package which is in the public domain.
+
+The 80 level includes the ENABLE word list, all the lists in the
+ENABLE supplement package (except for ABLE), the &quot;UK Advanced Cryptics
+Dictionary&quot; (UKACD), the list of signature words from the YAWL package,
+and the 10,196 places list from the MWords package.
+
+The ENABLE package, mainted by M\Cooper &lt;thegrendel@theriver.com&gt;,
+is in the Public Domain:
+
+  The ENABLE master word list, WORD.LST, is herewith formally released
+  into the Public Domain. Anyone is free to use it or distribute it in
+  any manner they see fit. No fee or registration is required for its
+  use nor are &quot;contributions&quot; solicited (if you feel you absolutely
+  must contribute something for your own peace of mind, the authors of
+  the ENABLE list ask that you make a donation on their behalf to your
+  favorite charity). This word list is our gift to the Scrabble
+  community, as an alternate to &quot;official&quot; word lists. Game designers
+  may feel free to incorporate the WORD.LST into their games. Please
+  mention the source and credit us as originators of the list. Note
+  that if you, as a game designer, use the WORD.LST in your product,
+  you may still copyright and protect your product, but you may *not*
+  legally copyright or in any way restrict redistribution of the
+  WORD.LST portion of your product. This *may* under law restrict your
+  rights to restrict your users&#x27; rights, but that is only fair.
+
+UKACD, by J Ross Beresford &lt;ross@bryson.demon.co.uk&gt;, is under the
+following copyright:
+
+  Copyright (c) J Ross Beresford 1993-1999. All Rights Reserved.
+
+  The following restriction is placed on the use of this publication:
+  if The UK Advanced Cryptics Dictionary is used in a software package
+  or redistributed in any form, the copyright notice must be
+  prominently displayed and the text of this document must be included
+  verbatim.
+
+  There are no other restrictions: I would like to see the list
+  distributed as widely as possible.
+
+The 95 level includes the 354,984 single words, 256,772 compound
+words, 4,946 female names and the 3,897 male names, and 21,986 names
+from the MWords package, ABLE.LST from the ENABLE Supplement, and some
+additional words found in my part-of-speech database that were not
+found anywhere else.
+
+Accent information was taken from UKACD.
+
+The VarCon package was used to create the American, British, Canadian,
+and Australian word list.  It is under the following copyright:
+
+  Copyright 2000-2016 by Kevin Atkinson
+
+  Permission to use, copy, modify, distribute and sell this array, the
+  associated software, and its documentation for any purpose is hereby
+  granted without fee, provided that the above copyright notice appears
+  in all copies and that both that copyright notice and this permission
+  notice appear in supporting documentation. Kevin Atkinson makes no
+  representations about the suitability of this array for any
+  purpose. It is provided &quot;as is&quot; without express or implied warranty.
+
+  Copyright 2016 by Benjamin Titze
+
+  Permission to use, copy, modify, distribute and sell this array, the
+  associated software, and its documentation for any purpose is hereby
+  granted without fee, provided that the above copyright notice appears
+  in all copies and that both that copyright notice and this permission
+  notice appear in supporting documentation. Benjamin Titze makes no
+  representations about the suitability of this array for any
+  purpose. It is provided &quot;as is&quot; without express or implied warranty.
+
+  Since the original words lists come from the Ispell distribution:
+
+  Copyright 1993, Geoff Kuenning, Granada Hills, CA
+  All rights reserved.
+
+  Redistribution and use in source and binary forms, with or without
+  modification, are permitted provided that the following conditions
+  are met:
+
+  1. Redistributions of source code must retain the above copyright
+     notice, this list of conditions and the following disclaimer.
+  2. Redistributions in binary form must reproduce the above copyright
+     notice, this list of conditions and the following disclaimer in the
+     documentation and/or other materials provided with the distribution.
+  3. All modifications to the source code must be clearly marked as
+     such.  Binary redistributions based on modified source code
+     must be clearly marked as modified versions in the documentation
+     and/or other materials provided with the distribution.
+  (clause 4 removed with permission from Geoff Kuenning)
+  5. The name of Geoff Kuenning may not be used to endorse or promote
+     products derived from this software without specific prior
+     written permission.
+
+  THIS SOFTWARE IS PROVIDED BY GEOFF KUENNING AND CONTRIBUTORS ``AS IS&#x27;&#x27; AND
+  ANY EXPRESS OR IMPLIED WARRANTIES, INCLUDING, BUT NOT LIMITED TO, THE
+  IMPLIED WARRANTIES OF MERCHANTABILITY AND FITNESS FOR A PARTICULAR PURPOSE
+  ARE DISCLAIMED.  IN NO EVENT SHALL GEOFF KUENNING OR CONTRIBUTORS BE LIABLE
+  FOR ANY DIRECT, INDIRECT, INCIDENTAL, SPECIAL, EXEMPLARY, OR CONSEQUENTIAL
+  DAMAGES (INCLUDING, BUT NOT LIMITED TO, PROCUREMENT OF SUBSTITUTE GOODS
+  OR SERVICES; LOSS OF USE, DATA, OR PROFITS; OR BUSINESS INTERRUPTION)
+  HOWEVER CAUSED AND ON ANY THEORY OF LIABILITY, WHETHER IN CONTRACT, STRICT
+  LIABILITY, OR TORT (INCLUDING NEGLIGENCE OR OTHERWISE) ARISING IN ANY WAY
+  OUT OF THE USE OF THIS SOFTWARE, EVEN IF ADVISED OF THE POSSIBILITY OF
+  SUCH DAMAGE.
+
+== 12dicts, by Alan Beale (https://wordlist.aspell.net/12dicts/) ==
+
+From ReadMe.html in 12dicts-6.0.2.zip:
+
+The 12dicts lists were compiled by Alan Beale. I explicitly release them to the public domain, but request acknowledgment of their use. (Actually, the dependency of the 2of12inf list and the 2+2+3 lists on AGID prevents their release into the public domain. However, I do not impose any additional requirements on their use beyond those imposed by AGID and its sources, as described in agid.txt.) - Alan Beale -
+
+AGID notices (agid.txt in 12dicts 6.0.2), which 2of12inf carries:
+
+Automatically Generated Inflection Database (AGID)
+
+August 19, 2000
+Revision 2
+
+Copyright 2000 by Kevin Atkinson &lt;kevina@users.sourceforge.net&gt;
+
+The file &quot;infl.txt&quot; is an automatically created database of the
+inflected forms of words from an insanely large word list.
+
+The latest version can be found at http://aspell.sourceforge.net/wl/.
+
+Entries are in the following form.
+
+&lt;word&gt; &lt;pos&gt;: &lt;inflected forms&gt;
+
+Where &lt;pos&gt; is V for verb, N for noun, or A or adjective or adverb.
+If &lt;pos&gt; is followed by a ? that means that the part-of-speech was not
+in the part-of-speech database however the inflected forms of the word
+where found in the word list.
+
+The inflected forms are in the following order for verbs (except for
+the verb &quot;be&quot;):
+  &lt;past tense&gt;  [&lt;past participle&gt;]  &lt;-ing form&gt;  &lt;plural form&gt;
+and for adjective or adverbs:
+  &lt;-er form&gt;  &lt;-est form&gt;
+There are two spaces between each form.
+
+A word in parentheses mean that it is considered a less preferred form
+of the previous inflection.  Two parentheses means that the word is
+even less preferred, etc.  A / between two words means that the two
+words are considered almost equal variants or that is is difficult to
+tell which one is the primary form.  They are ordered by preference
+however sometime this distinction is so slight it is meaningless.  A
+&quot;|&quot; between words means that both inflections are used depending on
+the meaning of the word.  If the distinction between the two forms can
+be described in a word than that word is found after the word in
+braces, for example:
+
+  hang V: hung {suspend} | hanged {execute}  hanging  hangs
+
+Notice how there is two spaces between the past tense, -ing form and
+plural form but not between the alternate forms of the past tense.  In
+general, if the &quot;|&quot; symbol would be needed more than once the words
+the entry is split up into multiple lines like so:
+
+  &lt;word&gt; [{explanation}] &lt;POS&gt;: &lt;inflected forms&gt;
+
+However, the past particle as past tense form are considered a single
+form. Thus, a &quot;|&quot; may appear more than once when the word contains
+both a past participial and past tense form.
+
+A /? between words means that both inflections were found in the word
+list but the script was not sure which one to use.  A ~ after a word
+means that there is a slight chance that it is the plural of a word.
+A ! after a word indicates that the word is likely an inflections of a
+similar word (generally one ending in e) and not the current word.  A
+? after a word means that the word was not in the word list but if it
+was it would be considered an inflected form of the base word.
+
+Fell free to send me corrections to correct any of these questionable
+words.  I am mostly interested in the preferred form of the word in
+the case of /? or words marked with a ~ that are actually valid.
+
+Words are in mixed case but all accents have been scripted thus words
+like café are instead cafe.
+
+The file &quot;variant&quot; contains a list of alternate inflections.
+
+The file &quot;irregular&quot; contains extra information where a noun or verb
+has irregular inflected forms.
+
+The file &quot;dontuse&quot; contains a list of words not to consider an
+inflected form of a word if more than one inflected form of a word is
+found.
+
+The files &quot;prefixes&quot; and &quot;suffixes&quot; contains a list of common prefixes
+and suffixes respectfully.  These files are used by the script to
+produce inflected forms for words that end in a word in the
+&quot;irregular&quot; file. If the beginning appears in the word list or the
+prefixes file and the ending appears in the irregular file I also
+consider &lt;prefix&gt;+&lt;irregular inflections&gt;.  If the prefix is 3 letters
+or more OR appears in the prefixes file and the suffix is 4 letters or
+more OR appears in the suffixes file I consider it the most likely
+choice, otherwise I consider it as a possible candidate but not the
+most likely choice.
+
+The file &quot;make-infl&quot; is the actual Perl script used to create the
+data base.
+
+CHANGES:
+
+From Revision 1 to 2 (August 18, 2000)
+
+  Classified variants as either almost equal, also used, or
+  secondary.
+
+  The / is now used to indicate equal variants.  &quot;/?&quot; is now used to
+  mean what &quot;/&quot; used to be.
+
+  Lots of additional rules added which greatly improved the results.
+
+COPYRIGHT AND SOURCE:
+
+The final product is under the following copyright, as well as any
+copyrights mentioned below.
+
+  Copyright 2000 by Kevin Atkinson
+
+  Permission to use, copy, modify, distribute and sell this database,
+  the associated scripts, the output created form the scripts and its
+  documentation for any purpose is hereby granted without fee,
+  provided that the above copyright notice appears in all copies and
+  that both that copyright notice and this permission notice appear in
+  supporting documentation. Kevin Atkinson makes no representations
+  about the suitability of this array for any purpose. It is provided
+  &quot;as is&quot; without express or implied warranty.
+
+The part-of-speech database used is created form the Moby
+part-of-speech database which is in the public domain:
+
+    The Moby lexicon project is complete and has
+    been place into the public domain. Use, sell,
+    rework, excerpt and use in any way on any platform.
+    
+    Placing this material on internal or public servers is
+    also encouraged. The compiler is not aware of any
+    export restrictions so freely distribute world-wide.
+    
+    You can verify the public domain status by contacting
+    
+    Grady Ward
+    3449 Martha Ct.
+    Arcata, CA  95521-4884
+    
+    grady@netcom.com
+    grady@northcoast.com
+
+and the WordNet database which is under the following copyright:
+
+    This software and database is being provided to you, the LICENSEE, by
+    Princeton University under the following license.  By obtaining, using  
+    and/or copying this software and database, you agree that you have  
+    read, understood, and will comply with these terms and conditions.:  
+  
+    Permission to use, copy, modify and distribute this software and
+    database and its documentation for any purpose and without fee or
+    royalty is hereby granted, provided that you agree to comply with  
+    the following copyright notice and statements, including the disclaimer,  
+    and that the same appear on ALL copies of the software, database and  
+    documentation, including modifications that you make for internal  
+    use or for distribution.  
+  
+    WordNet 1.6 Copyright 1997 by Princeton University.  All rights reserved.  
+  
+    THIS SOFTWARE AND DATABASE IS PROVIDED &quot;AS IS&quot; AND PRINCETON  
+    UNIVERSITY MAKES NO REPRESENTATIONS OR WARRANTIES, EXPRESS OR  
+    IMPLIED.  BY WAY OF EXAMPLE, BUT NOT LIMITATION, PRINCETON  
+    UNIVERSITY MAKES NO REPRESENTATIONS OR WARRANTIES OF MERCHANT-  
+    ABILITY OR FITNESS FOR ANY PARTICULAR PURPOSE OR THAT THE USE  
+    OF THE LICENSED SOFTWARE, DATABASE OR DOCUMENTATION WILL NOT  
+    INFRINGE ANY THIRD PARTY PATENTS, COPYRIGHTS, TRADEMARKS OR  
+    OTHER RIGHTS.
+  
+    The name of Princeton University or Princeton may not be used in  
+    advertising or publicity pertaining to distribution of the software  
+    and/or database.  Title to copyright in this software, database and  
+    any associated documentation shall at all times remain with  
+    Princeton University and LICENSEE agrees to preserve same.  
+
+The word list used is a combination of several word list:
+
+1) Most of the word lists from the Moby Words package:
+
+     10196pla.ces 113809of.fic 21986na.mes 256772co.mpo 354984si.ngl
+     3897male.nam 4160offi.cia 4946fema.len 6213acro.nym 74550com.mon
+   
+   The Moby Word package, like the Part-Of-Speech database is in the
+   public domain.
+
+2) The ENABLE2K word lists which is in the public domain:
+
+     The ENABLE master word list, WORD.LST, is herewith formally
+     released into the Public Domain. Anyone is free to use it or
+     distribute it in any manner they see fit. No fee or registration
+     is required for its use nor are &quot;contributions&quot; solicited (if you
+     feel you absolutely must contribute something for your own peace
+     of mind, the authors of the ENABLE list ask that you make a
+     donation on their behalf to your favorite charity). This word
+     list is our gift to the Scrabble community, as an alternate to
+     &quot;official&quot; word lists. Game designers may feel free to
+     incorporate the WORD.LST into their games. Please mention the
+     source and credit us as originators of the list. Note that if
+     you, as a game designer, use the WORD.LST in your product, you
+     may still copyright and protect your product, but you may *not*
+     legally copyright or in any way restrict redistribution of the
+     WORD.LST portion of your product. This *may* under law restrict
+     your rights to restrict your users&#x27; rights, but that is only
+     fair.
+
+3) All of the word lists in the ENABLE2K Supplemnt which consists of:
+
+     2DICTS.LST  ALSO.LST   LETTERS.LST  OSPDADD.LST  UCACR.LST
+     ABLE.LST    LCACR.LST  NOPOS.LST    PLURALS.LST  UPPER.LST
+
+   All of these word lists are also in the public domain.
+
+4) The list of signature words from the YAWL package which is in the
+   public domain.
+
+5) The UK Advanced Cryptics Dictionary which in under the following
+   copyright:
+
+     Copyright (c) J Ross Beresford 1993-1999. All Rights Reserved.
+
+     The following restriction is placed on the use of this
+     publication: if The UK Advanced Cryptics Dictionary is used
+     in a software package or redistributed in any form, the
+     copyright notice must be prominently displayed and the text
+     of this document must be included verbatim.
+
+     There are no other restrictions: I would like to see the
+     list distributed as widely as possible.
+
+6) Some extra words found in the Part-Of-Speech database that was not
+   found in any of the above word list.
+
+7) Words found in the Jargon File Word List package, available at
+   http://aspell.sourceforge.net/wl/, which is in the Public Domain.
+
+8) And finally some extra words that I added myself.  These words can be
+   found in the file &quot;extra-words&quot;
+
+The &quot;dontuse&quot;, &quot;irregular&quot;, and &quot;variant&quot; file was created by me
+(Kevin Atkinson) from numerous sources.
+
+== LDNOOBW, by Shutterstock and contributors ==
+
+List of Dirty, Naughty, Obscene, and Otherwise Bad Words (https://github.com/LDNOOBW/List-of-Dirty-Naughty-Obscene-and-Otherwise-Bad-Words),
+licensed under CC BY 4.0 (https://creativecommons.org/licenses/by/4.0/). Used only to leave words out; nothing from it ships.
+</pre>
+    </main>
+
+    <footer>
+        <div class="footer-links">
+            <a href="/">PolySphereLabs</a>
+            <a href="/drift/privacy.html">Drift Privacy Policy</a>
+            <a href="/drift/support.html">Drift Support</a>
+            <a href="/drift/credits.html">Drift Credits</a>
+        </div>
+    </footer>
+</body>
+</html>
